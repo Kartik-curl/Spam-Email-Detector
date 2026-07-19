@@ -1,5 +1,7 @@
 # 📧 Spam Email Detector
 
+# Live Link- https://spam-email-detector-by-kartik.streamlit.app
+
 A machine learning-based **Spam Email Detector** built with **Streamlit** that classifies emails as **Spam** or **Ham (Not Spam)**. The application supports both manual text input and text file upload, making it easy to analyze individual emails or stored email content with a accuracy of 98%.
 
 ---
@@ -152,6 +154,16 @@ streamlit run app.py
 
 ---
 
-## 📜 License
+## 👨‍💻 Author
 
-This project is developed for educational and learning purposes.
+**Kartik Thakur**
+
+- AI & Machine Learning Enthusiast
+- Python Developer
+- Streamlit Developer
+
+---
+
+## ⭐ If you like this project
+
+Give it a ⭐ on GitHub and share it with others!
